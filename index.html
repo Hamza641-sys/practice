@@ -1,0 +1,1051 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio | Muhammad Hamza Nadeem</title>
+
+    <style>
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f7fc;
+    color:#333;
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#0d47a1;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+    z-index:1000;
+    box-shadow:0 2px 15px rgba(0,0,0,.15);
+}
+
+.logo{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:30px;
+    color:#fff;
+    cursor:pointer;
+}
+
+.navbar ul{
+    display:flex;
+    list-style:none;
+}
+
+.navbar li{
+    margin-left:25px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+    font-weight:500;
+}
+
+.navbar a:hover{
+    color:#ffd54f;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+    padding:140px 8% 80px;
+    display:flex;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#1565c0,#42a5f5);
+    color:white;
+}
+
+.hero-content{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:100%;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h1{
+    font-size:52px;
+    margin:10px 0;
+}
+
+.hero-text h2{
+    font-weight:400;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:30px;
+    max-width:600px;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    border:8px solid white;
+    object-fit:cover;
+    box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.btn{
+    display:inline-block;
+    background:white;
+    color:#1565c0;
+    padding:12px 28px;
+    border-radius:30px;
+    text-decoration:none;
+    margin-right:15px;
+    transition:.3s;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#ffd54f;
+}
+
+.btn-secondary{
+    background:transparent;
+    border:2px solid white;
+    color:white;
+}
+
+.btn-secondary:hover{
+    background:white;
+    color:#1565c0;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+
+.section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+    color:#0d47a1;
+}
+
+/* ===========================
+   ABOUT
+=========================== */
+
+.about-container{
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:40px;
+}
+
+.about-info{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.about-info table{
+    width:100%;
+}
+
+.about-info td{
+    padding:10px;
+}
+
+/* ===========================
+   TABLE
+=========================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+th{
+    background:#1565c0;
+    color:white;
+    padding:15px;
+}
+
+td{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+    background:#f5f5f5;
+}
+
+/* ===========================
+   SKILLS
+=========================== */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.skill{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.progress{
+    width:100%;
+    height:10px;
+    background:#ddd;
+    border-radius:20px;
+    margin-top:10px;
+}
+
+.progress span{
+    display:block;
+    height:100%;
+    background:#1565c0;
+    border-radius:20px;
+}
+
+/* ===========================
+   CARDS
+=========================== */
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* ===========================
+   TIMELINE
+=========================== */
+
+.timeline-item{
+    background:white;
+    margin-bottom:25px;
+    padding:25px;
+    border-left:5px solid #1565c0;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+/* ===========================
+   ACHIEVEMENTS
+=========================== */
+
+.achievement-list li{
+    margin-bottom:12px;
+    margin-left:20px;
+}
+
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact-form{
+    max-width:700px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.contact-form button{
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    cursor:pointer;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#0d47a1;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.menu-toggle{
+    display:block;
+}
+
+.navbar ul{
+    display:none;
+    position:absolute;
+    top:70px;
+    left:0;
+    width:100%;
+    background:#0d47a1;
+    flex-direction:column;
+    text-align:center;
+    padding:15px 0;
+}
+
+.navbar ul.active{
+    display:flex;
+}
+
+.navbar li{
+    margin:12px 0;
+}
+
+.hero-content{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text{
+    min-width:100%;
+}
+
+.hero-image{
+margin-top:40px;
+}
+
+.about-container{
+grid-template-columns:1fr;
+}
+
+.hero-text h1{
+font-size:38px;
+}
+
+.title{
+font-size:30px;
+}
+
+/* ===== Responsive Tables ===== */
+
+
+
+#education table,
+.language-table{
+    display:table;
+    width:100%;
+    table-layout:auto;
+}
+
+#education th,
+#education td,
+.language-table th,
+.language-table td{
+    white-space:normal;
+    word-break:normal;      /* break-word ki jagah */
+    overflow-wrap:normal;   /* optional */
+    font-size:13px;
+    padding:8px;
+}
+
+}
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+Muhammad Hamza
+</div>
+
+<div class="menu-toggle">&#9776;</div>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<div class="hero-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Muhammad Hamza Nadeem</h1>
+
+<h2>Web Developer | BBA Student | AI Enthusiast</h2>
+
+<p>
+
+Passionate about designing modern, responsive websites and learning emerging technologies.
+I enjoy solving real-world problems through programming and continuous learning.
+
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+<a href="#projects" class="btn btn-secondary">
+View Projects
+</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="My Photo.jpeg" alt="Muhammad Hamza">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about" class="section">
+
+<h2 class="title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<p>
+
+I am <b>Muhammad Hamza Nadeem</b>, A motivated BBA student at the University of Peshawar with a strong passion for Software Engineering, Full Stack Web Development, Artificial Intelligence, and Programming. I enjoy developing modern, responsive, and user-friendly web applications while continuously learning new technologies and improving my technical expertise. My <b>experience Includes</b> HTML, CSS, JavaScript, PHP, Python, C++, SQL, Bootstrap, Database Management, Git, and Responsive Web Design, enabling me to build efficient, scalable, and practical software solutions.<br>
+
+Along with my technical abilities, I possess <b>strong</b> communication, leadership, teamwork, problem-solving, critical thinking, creativity, adaptability, time management, project management, public speaking, content creation, mentoring, and interpersonal <b>skills.</b><br>
+
+I enjoy working in collaborative environments, taking on new challenges, and continuously enhancing both my technical and professional capabilities. My goal is to become a skilled <b>Software Engineer and Full Stack Web Developer</b>, delivering innovative software solutions that create real-world impact while contributing to the growth of the IT industry.
+
+</p>
+
+</div>
+
+<div class="about-info">
+
+<h3>Personal Information</h3>
+
+<table>
+
+<tr>
+<td><strong>Name</strong></td>
+<td>Muhammad Hamza Nadeem</td>
+</tr>
+
+<tr>
+<td><strong>Date of Birth</strong></td>
+<td>01 June 2003</td>
+</tr>
+
+<tr>
+<td><strong>Nationality</strong></td>
+<td>Pakistani</td>
+</tr>
+
+<tr>
+<td><strong>Religion</strong></td>
+<td>Islam</td>
+</tr>
+
+<tr>
+<td><strong>City</strong></td>
+<td>Peshawar</td>
+</tr>
+
+<tr>
+<td><strong>Phone</strong></td>
+<td>0348-9386552</td>
+</tr>
+
+<tr>
+<td><strong>Email</strong></td>
+<td>hamxan017@gmail.com</td>
+</tr>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= EDUCATION ================= -->
+
+<section id="education" class="section">
+
+<h2 class="title">
+Education
+</h2>
+
+<div class="education-card">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Degree</th>
+<th>Institute</th>
+<th>Board / University</th>
+<th>Year</th>
+<th>Result</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>SSC</td>
+<td>Government School</td>
+<td>Peshawar Board</td>
+<td>2020</td>
+<td>85%</td>
+
+</tr>
+
+<tr>
+
+<td>FA</td>
+<td>Government College</td>
+<td>Peshawar Board</td>
+<td>2022</td>
+<td>82%</td>
+
+</tr>
+
+<tr>
+
+<td>BBA</td>
+<td>University of Peshawar</td>
+<td>University of Peshawar</td>
+<td>2026</td>
+<td>In Progress</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</section>
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section">
+
+<h2 class="title">
+Technical Skills
+</h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+
+<h3>HTML</h3>
+
+<div class="progress">
+<span style="width:95%"></span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>CSS</h3>
+
+<div class="progress">
+<span style="width:90%"></span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>JavaScript</h3>
+
+<div class="progress">
+<span style="width:80%"></span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>Python</h3>
+
+<div class="progress">
+<span style="width:85%"></span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>C++</h3>
+
+<div class="progress">
+<span style="width:80%"></span>
+</div>
+
+</div>
+
+<div class="skill">
+
+<h3>PHP</h3>
+
+<div class="progress">
+<span style="width:75%"></span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects" class="section">
+
+<h2 class="title">Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>
+Designed a fully responsive personal portfolio using HTML, CSS and JavaScript.
+</p>
+</div>
+
+<div class="card">
+<h3>Restaurant Website</h3>
+<p>
+Created a modern restaurant landing page with responsive layout and attractive UI.
+</p>
+</div>
+
+<div class="card">
+<h3>Student Management System</h3>
+<p>
+Python application to manage student records with CRUD functionality.
+</p>
+</div>
+
+<div class="card">
+<h3>Calculator</h3>
+<p>
+Simple calculator developed in C++ using object-oriented programming.
+</p>
+</div>
+
+<div class="card">
+<h3>AI Chatbot</h3>
+<p>
+Basic chatbot built using Python fundamentals and AI concepts.
+</p>
+</div>
+
+<div class="card">
+<h3>Business Website</h3>
+<p>
+Professional business website with responsive pages and contact form.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+
+<section id="experience" class="section">
+
+<h2 class="title">Work Experience</h2>
+
+<div class="timeline">
+
+<div class="timeline-item">
+
+<h3>Intern Web Developer</h3>
+
+<h4>ABC Software House</h4>
+
+<p>
+
+Duration: 3 Months
+
+</p>
+
+<ul>
+
+<li>Designed responsive web pages.</li>
+
+<li>Worked with senior developers.</li>
+
+<li>Maintained existing websites.</li>
+
+<li>Fixed website bugs.</li>
+
+</ul>
+
+</div>
+
+<div class="timeline-item">
+
+<h3>Freelance Web Developer</h3>
+
+<h4>Fiverr</h4>
+
+<p>
+
+Duration: 1 Year
+
+</p>
+
+<ul>
+
+<li>Built portfolio websites.</li>
+
+<li>Designed landing pages.</li>
+
+<li>Converted PSD to HTML.</li>
+
+<li>Client support and maintenance.</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+
+<section class="section">
+
+<h2 class="title">Certifications</h2>
+
+<div class="card-container">
+
+<div class="card">HTML & CSS Certificate</div>
+
+<div class="card">JavaScript Certificate</div>
+
+<div class="card">Python Programming</div>
+
+<div class="card">Graphic Designing</div>
+
+<div class="card">AI Fundamentals</div>
+
+<div class="card">Digital Marketing</div>
+
+</div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+
+<section class="section">
+
+<h2 class="title">Achievements</h2>
+
+<ul class="achievement-list">
+
+<li>Completed Full Stack Web Development Training.</li>
+
+<li>Built Multiple Responsive Websites.</li>
+
+<li>Created Personal Portfolio Website.</li>
+
+<li>Strong knowledge of HTML, CSS and JavaScript.</li>
+
+<li>Completed Python Programming Projects.</li>
+
+<li>Excellent Communication Skills.</li>
+
+</ul>
+
+</section>
+
+<!-- ================= LANGUAGES ================= -->
+
+<section class="section">
+
+<h2 class="title">Languages</h2>
+
+<table class="language-table">
+
+<tr>
+
+<th>Language</th>
+
+<th>Reading</th>
+
+<th>Writing</th>
+
+<th>Speaking</th>
+
+</tr>
+
+<tr>
+
+<td>English</td>
+
+<td>Excellent</td>
+
+<td>Good</td>
+
+<td>Excellent</td>
+
+</tr>
+
+<tr>
+
+<td>Urdu</td>
+
+<td>Excellent</td>
+
+<td>Excellent</td>
+
+<td>Excellent</td>
+
+</tr>
+
+<tr>
+
+<td>Pashto</td>
+
+<td>Good</td>
+
+<td>Good</td>
+
+<td>Excellent</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="section">
+
+<h2 class="title">Contact Me</h2>
+
+<form class="contact-form">
+
+<input
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+type="email"
+placeholder="Email Address"
+required>
+
+<input
+type="tel"
+placeholder="Phone Number">
+
+<textarea
+rows="6"
+placeholder="Write your message"></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<h2>Muhammad Hamza Nadeem</h2>
+
+<p>
+
+Web Developer | AI Enthusiast | BBA Student
+
+</p>
+
+<p>
+
+Email:
+hamxan017@gmail.com
+
+</p>
+
+<p>
+
+Phone:
+0348-9386552
+
+</p>
+
+<p>
+
+© 2026 All Rights Reserved.
+
+</p>
+
+</footer>
+
+<script>
+    // Smooth Scroll for Navigation Links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+            behavior: "smooth"
+        });
+    });
+});
+
+// Sticky Navbar Shadow
+window.addEventListener("scroll", function () {
+
+    const navbar = document.querySelector(".navbar");
+
+    if (window.scrollY > 50) {
+        navbar.style.boxShadow = "0 5px 20px rgba(0,0,0,.25)";
+    } else {
+        navbar.style.boxShadow = "0 2px 10px rgba(0,0,0,.15)";
+    }
+
+});
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navMenu = document.querySelector(".navbar ul");
+
+menuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+</script>
+</body>
+</html>
